@@ -1,5 +1,7 @@
 # Açaí do Pará
 
+**[Abrir o site online](https://dradexz.github.io/acai-do-para-site/)**
+
 Site acadêmico de gastronomia paraense. HTML, CSS e JavaScript, com fotografias locais, catálogo, filtros, carrinho demonstrativo, validação de contato e montador de combinação.
 
 ## Publicação
